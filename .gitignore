@@ -1,0 +1,13 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Local QA artifacts, screenshots, logs and signing material
+qa/
+*.log
+*.jks
+*.keystore

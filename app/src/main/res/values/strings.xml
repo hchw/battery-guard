@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">低电量自动关机</string>
+    <string name="accessibility_label">低电量自动关机</string>
+    <string name="accessibility_description">仅用于在电量达到你设定的低电量阈值且未充电时，调出系统电源菜单并自动点击“关机”。不会读取、保存或上传其他应用的内容。</string>
+    <string name="notification_channel_name">电量守护状态</string>
+    <string name="notification_channel_desc">显示低电量自动关机功能当前是否在后台运行</string>
+    <string name="alert_channel_name">需要处理的提醒</string>
+    <string name="alert_channel_desc">当低电量自动关机因权限缺失而无法执行时提醒</string>
+    <string name="notification_title">低电量自动关机</string>
+</resources>
